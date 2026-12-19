@@ -1,6 +1,6 @@
-## Некоторые полезные ресурсы
+## РќРµРєРѕС‚РѕСЂС‹Рµ РїРѕР»РµР·РЅС‹Рµ СЂРµСЃСѓСЂСЃС‹
 
-* [Библиотека разработок по QuickBasic](https://github.com/qb40/qb40.github.io)
-* [Игры под DOS с открытым кодом](https://habr.com/ru/companies/cloud4y/articles/657281/)
-* [Игры и утилиты для QuickBasic](https://www.phatcode.net/downloads.php?sub=games)
-* [Исходники на Паскале](https://pascal.sources.ru/authors/kalinins.htm)
+* [Р‘РёР±Р»РёРѕС‚РµРєР° СЂР°Р·СЂР°Р±РѕС‚РѕРє РїРѕ QuickBasic](https://github.com/qb40/qb40.github.io)
+* [РРіСЂС‹ РїРѕРґ DOS СЃ РѕС‚РєСЂС‹С‚С‹Рј РєРѕРґРѕРј](https://habr.com/ru/companies/cloud4y/articles/657281/)
+* [РРіСЂС‹ Рё СѓС‚РёР»РёС‚С‹ РґР»СЏ QuickBasic](https://www.phatcode.net/downloads.php?sub=games)
+* [РСЃС…РѕРґРЅРёРєРё РЅР° РџР°СЃРєР°Р»Рµ](https://pascal.sources.ru/authors/kalinins.htm)
